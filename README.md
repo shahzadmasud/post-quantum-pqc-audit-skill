@@ -20,7 +20,7 @@ When post-quantum advisories drop, most developers either panic over things that
 
 ```bash
 # Clone into your project's skills directory (works with Claude Code, Codex, Cursor, Antigravity)
-git clone https://github.com/0xburn/post-quantum-pqc-audit-skill.git /tmp/pqc-skill
+git clone https://github.com/shahzadmasud/post-quantum-pqc-audit-skill.git /tmp/pqc-skill
 # Review and pin the exact commit before installing instructions into an agent.
 reviewed_commit=PUT_FULL_COMMIT_SHA_HERE
 git -C /tmp/pqc-skill checkout "$reviewed_commit"
@@ -88,10 +88,3 @@ To show what this skill catches on a real production stack, here is an anonymize
 
 - **Fixed Today (You Control):** Bumped Vercel to Node `24.x`, upgraded Caddy to `2.10+` (Go 1.24+), scheduled Electron `35+` (`net.fetch()`) + macOS notarization and worker OpenSSL 3.5+ upgrades, split shared secrets, added S3 `aws:SecureTransport: false` Deny, and removed the unencrypted local dump.
 - **Vendor-Blocked (Re-Probe Quarterly):** Managed Auth TLS, Stripe API TLS, Discord `Ed25519` webhooks, and CloudFront `RSA-2048` signed URLs (5-minute TTL).
-
----
-
-## Author & License
-
-Built by **[@peteyburn](https://x.com/peteyburn)** (`0xburn`).  
-Licensed under the [MIT License](LICENSE).
